@@ -38,7 +38,7 @@ Hackathon is great fun, but it can also be an intense and stressful weekend at t
 
 Selected goodies, advises, sites and softwares for you to get started even faster:
 
-Toolkit.pdf
+[Download 2018 Toolkit.pdf](https://github.com/SpaceAppsTartu/2018/blob/master/Toolkit.pdf)
 
 ## The NASA Global Challenges
 
@@ -46,9 +46,15 @@ Please read about the announced categories on the NASA Space Apps homepage.
 
 Each of these have already attached background information and resources to give you a head start. Please go carefully through the information in order to understand if this could be your topic.
 
-## NASA Open Data
+## Make use of free and open data for your story
 
-Some background reading about virtual “Data Bootcamp”, and start looking into NASA's open data portals:
+Check this short presentation held at SPARK Hub for the Tartu SpaceTech 2019 hackathon earlier this year:
+ 
+- https://kodu.ut.ee/~kmoch/SpaceTech_2019_open_geodata/#/
+
+### NASA Open Data
+
+Some background reading about virtual "Data Bootcamp", and start looking into NASA's open data portals:
 
 - https://open.nasa.gov/explore/datanauts/
 - https://open.nasa.gov/open-data
@@ -56,9 +62,10 @@ Some background reading about virtual “Data Bootcamp”, and start looking int
 
 Consider checking ideas and projects that have been successful in the last years:
 
-- https://2017.spaceappschallenge.org/ and for the years before, 2016 ...
+- Tartu Space apps projects last year: https://2018.spaceappschallenge.org/locations/tartu/
+- NASA global projects last year https://2018.spaceappschallenge.org/ and the years before, 2017 ...
 
-## ESA Open Data
+### ESA Open Data
 
 Although this is a NASA event, you might want to mesh data from NASA with data from ESA (European Space Agency), Europe's counterpart to NASA. It might even be of wider interest to both NASA and ESA data users, which websites are better to navigate, or what different types of data is available:
 
