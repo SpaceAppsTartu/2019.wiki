@@ -8,6 +8,8 @@ https://2019.spaceappschallenge.org/locations/tartu/
 
 The most important thing is to bring your ideas, spirit of fun and helping others!
 
+https://spaceapps2019.ut.ee/important-participant-info
+
 ### Tech and equipment
 
 Most participants form teams and work together and allocate different tasks to different team members. For instance you may be great at ideating and creating a marketing pitch through a storyboard. Another team member may mine data for the concepts so needs a computer and someone else could focus their energy on elements of a winning video. So not everyone needs a laptop but if you have one then bring - for some tea members a tablet would also be enough.
