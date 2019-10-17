@@ -38,7 +38,7 @@ Hackathon is great fun, but it can also be an intense and stressful weekend at t
 
 Selected goodies, advises, sites and softwares for you to get started even faster:
 
-[Download 2018 Toolkit.pdf](https://github.com/SpaceAppsTartu/2018/blob/master/Toolkit.pdf)
+[Download 2019 Toolkit.pdf](https://github.com/SpaceAppsTartu/2019/blob/master/Toolkit.pdf)
 
 ## The NASA Global Challenges
 
@@ -87,12 +87,6 @@ If you think you have a great idea for a project and/or you would like to gather
 
 Please have a look at the role descriptions (below). Ideally, you can identify the role that best suits you and each team needs to have at least one of each. 
 
-### THE HACKER
-
-Resembling MacGyver with your ability to wield code, programing languages, tools or hardware gadgets, everyone else get dizzy trying to keep up with you when you are plugged into the Matrix.
-Examples: Backend Ninja, Fullstack Dev, Maker, Engineer
-The Hacker role is mainly meant for Dev/Coding, frontend/backend programming skills. But we also suggest this role for also less programming related capabilities around hardware, engineering, building things and making things work in general.
-
 ### THE VISIONARY
 
 We all have problems and you want and know to solve them. You come to the hackathon with an idea. Your passion and creativity to come up with and explore solutions motivates others to get behind the problem as well.
@@ -111,6 +105,12 @@ You are a doer, you get things done. You know how to sell anything to anyone. Yo
 Examples: Team lead, Support, Sales
 The Hustler role is typically a hybrid of a leader, a sales person and the guy who just gets stuff done. You organise resources and make sure everyone has something to do and the team can work at full efficiency.
 Please identify and select which role is most suitable for you.
+
+### THE HACKER
+
+Resembling MacGyver with your ability to wield code, programing languages, tools or hardware gadgets, everyone else get dizzy trying to keep up with you when you are plugged into the Matrix.
+Examples: Backend Ninja, Fullstack Dev, Maker, Engineer
+The Hacker role is mainly meant for Dev/Coding, frontend/backend programming skills. But we also suggest this role for also less programming related capabilities around hardware, engineering, building things and making things work in general.
 
 If you really can’t find a role for you, don’t worry, we’ll find suitable team for you based on the areas you feel most comfortable with via a skillshare wall.
 
